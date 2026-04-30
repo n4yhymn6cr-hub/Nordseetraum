@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.nordseetraum.de)",
+      "Skill(firecrawl-crawl)",
+      "Skill(firecrawl-crawl:*)",
+      "Bash(python3 -c ' *)",
+      "Read(//Users/apple/.agents/skills/ui-ux-pro-max/**)",
+      "Bash(python3 scripts/search.py \"vacation rental portal coastal warm cozy family tourism\" --design-system -p \"Nordseetraum\" -f markdown)",
+      "Bash(python3 scripts/search.py \"warm cozy tourism hospitality coastal\" --domain color -n 5)",
+      "Bash(python3 scripts/search.py \"warm coastal hospitality inviting\" --domain style -n 3)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(mkdir -p /Users/apple/Desktop/nordseetraum-web)",
+      "Read(//Users/apple/Desktop/**)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3456)",
+      "Bash(git -C /Users/apple/Desktop/Nordseetraum status)",
+      "Bash(git -C /Users/apple/Desktop/Nordseetraum remote -v)",
+      "Bash(gh repo *)",
+      "Bash(gh api *)",
+      "Bash(rsync -av --exclude='node_modules' --exclude='.next' --exclude='.git' /Users/apple/Desktop/nordseetraum-web/ /Users/apple/Desktop/Nordseetraum/)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}
